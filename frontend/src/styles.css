@@ -1081,6 +1081,23 @@ ul.tag-list li {
  * FOOTER
  * ============================================================================ */
 
+.article-cover-image {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+  background: #f3f3f3;
+}
+
+.article-cover-image-preview {
+  max-height: 220px;
+  margin-bottom: 1rem;
+}
+
+.article-cover-image-detail {
+  max-height: 420px;
+  margin-bottom: 1.5rem;
+}
+
 footer {
   background: #fff;
   border-top: 1px solid #eee;

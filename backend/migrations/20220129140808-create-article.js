@@ -20,6 +20,10 @@ module.exports = {
       body: {
         type: Sequelize.TEXT,
       },
+      coverImage: {
+        type: Sequelize.STRING,
+        allowNull: true,
+      },
       createdAt: {
         allowNull: false,
         type: Sequelize.DATE,
